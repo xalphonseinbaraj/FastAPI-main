@@ -1,0 +1,13 @@
+prefix=E:/FastAPI-main/FastAPI-main/fastapi/Library
+exec_prefix=E:/FastAPI-main/FastAPI-main/fastapi/Library
+libdir=E:/FastAPI-main/FastAPI-main/fastapi/Library/lib
+sharedlibdir=E:/FastAPI-main/FastAPI-main/fastapi/Library/lib
+includedir=E:/FastAPI-main/FastAPI-main/fastapi/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
